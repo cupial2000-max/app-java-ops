@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/cupial2000-max/app-java-1.git', branch: 'main'
+                git url: 'https://github.com/cupial2000-max/app-java.git', branch: 'main'
             }
         }
 
